@@ -88,9 +88,17 @@ def run_function_from_arguments(N):
 
 
 def run_function_from_argument(N):
+    # Cast f to a non-variadic function pointer with the right arity. On
+    # Apple arm64 the variadic ABI pushes all args to the stack while the
+    # AArch64 PCS used by JIT'd kernels passes the first 8 in registers,
+    # so calling via the variadic typedef sends garbage to the kernel.
+    if N == 0:
+        sig = 'void(*)()'
+    else:
+        sig = 'void(*)(' + ', '.join(['void*'] * N) + ')'
     content  = '  case {N}:\n'.format(N=N)
-    content += '    f('
-    indent = ' ' * 6  # '    f('
+    content += '    (({sig})f)('.format(sig=sig)
+    indent = ' ' * (8 + len(sig))  # align under '    ((SIG)f)('
 
     for n in range(N):
         content += 'args[{n}]'.format(n=n)
