@@ -12,17 +12,17 @@ C     used scratch arrays
 C     NOTE: no initial declaration needed. Linker will take 
 c           care about the size of the CBs automatically
 c
-c      COMMON /CTMP1/ DUMMY1(LCTMP1)
-c      COMMON /CTMP0/ DUMMY0(LCTMP0)
+c      COMMON /ctmp1_drive1/ DUMMY1(LCTMP1)
+c      COMMON /ctmp0_drive1/ DUMMY0(LCTMP0)
 c
-c      COMMON /SCRNS/ DUMMY2(LX1,LY1,LZ1,LELT,7)
-c      COMMON /SCRUZ/ DUMMY3(LX1,LY1,LZ1,LELT,4)
-c      COMMON /SCREV/ DUMMY4(LX1,LY1,LZ1,LELT,2)
-c      COMMON /SCRVH/ DUMMY5(LX1,LY1,LZ1,LELT,2)
-c      COMMON /SCRMG/ DUMMY6(LX1,LY1,LZ1,LELT,4)
-c      COMMON /SCRCH/ DUMMY7(LX1,LY1,LZ1,LELT,2)
-c      COMMON /SCRSF/ DUMMY8(LX1,LY1,LZ1,LELT,3)
-c      COMMON /SCRCG/ DUMM10(LX1,LY1,LZ1,LELT,1)
+c      COMMON /scrns_drive1/ DUMMY2(LX1,LY1,LZ1,LELT,7)
+c      COMMON /scruz_drive1/ DUMMY3(LX1,LY1,LZ1,LELT,4)
+c      COMMON /screv_drive1/ DUMMY4(LX1,LY1,LZ1,LELT,2)
+c      COMMON /scrvh_drive1/ DUMMY5(LX1,LY1,LZ1,LELT,2)
+c      COMMON /scrmg_drive1/ DUMMY6(LX1,LY1,LZ1,LELT,4)
+c      COMMON /scrch_drive1/ DUMMY7(LX1,LY1,LZ1,LELT,2)
+c      COMMON /scrsf_drive1/ DUMMY8(LX1,LY1,LZ1,LELT,3)
+c      COMMON /scrcg_drive1/ DUMM10(LX1,LY1,LZ1,LELT,1)
 
       integer comm
       common /nekmpi/ mid,mp,nekcomm,nekgroup,nekreal

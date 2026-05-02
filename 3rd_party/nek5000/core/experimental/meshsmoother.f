@@ -783,7 +783,7 @@ c     This routine fixes the curved edges post smoothing
      $     zmc(lxc,lyc,lzc,lelv)
       common /coarsemesh/ xmc,ymc,zmc
 
-      common /ctmp0/ zg(3)
+      common /ctmp0_meshsmoother/ zg(3)
       real w1(lxc*lyc*lzc*lelv),w2(lxc*lyc*lzc*lelv)
       real vcmask(lxc,lyc,lzc,lelv)
       integer f,e,nedge,n,nfaces,gshlc
@@ -1425,7 +1425,7 @@ c-----------------------------------------------------------------------
       INCLUDE 'SOLN'
 C
 C     Note: Subroutines GLMAPM1, GEODAT1, AREA2, SETWGTR and AREA3 
-C           share the same array structure in Scratch Common /SCRNS/.
+C           share the same array structure in Scratch Common /scrns_meshsmoother/.
       parameter (lxc=3,lyc=3,lzc=1+(ldim-2)*(lxc-1))
       parameter (nxc=3,nyc=3,nzc=1+(ldim-2)*(nxc-1))
       real xmc(lxc,lyc,lzc,lelv),ymc(lxc,lyc,lzc,lelv),
@@ -1718,7 +1718,7 @@ c
       integer   napprox(1)
 
       parameter (lt=lx1*ly1*lz1*lelv)
-      common /scruz/ r (lt),ub(lt)
+      common /scruz_meshsmoother/ r (lt),ub(lt)
 
       logical ifstdh
       character*4  cname
