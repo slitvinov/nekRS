@@ -19,7 +19,7 @@ c
       real visc(lx1,ly1,lz1,lelt)
       save visc
 
-      common /SCRMG/ r (lx1*ly1*lz1,lelt),
+      common /scrmg_avm/ r (lx1*ly1*lz1,lelt),
      $               tx(lx1*ly1*lz1,lelt),
      $               ty(lx1*ly1*lz1,lelt),
      $               tz(lx1*ly1*lz1,lelt)

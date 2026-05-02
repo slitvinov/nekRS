@@ -629,7 +629,7 @@ c
 
       real divin(lx2,ly2,lz2,lelv), phipin(lx1,ly1,lz1,lelt)
 
-      COMMON /SCRNS/ ur(lx1,ly1,lz1,lelt)
+      COMMON /scrns_lpm_solve/ ur(lx1,ly1,lz1,lelt)
      >              ,us(lx1,ly1,lz1,lelt)
      >              ,ut(lx1,ly1,lz1,lelt)
      >              ,phigin(lx1,ly1,lz1,lelt)

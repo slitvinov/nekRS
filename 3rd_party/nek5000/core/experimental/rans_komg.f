@@ -185,7 +185,7 @@ c
       include 'RANS_KOMG'
 
       real w1,w2,w3,w4,w5
-      common /SCRNS/
+      common /scrns_rans_komg/
      & w1(lx1*ly1*lz1*lelv)
      &,w2(lx1*ly1*lz1*lelv)
      &,w3(lx1*ly1*lz1*lelv)
@@ -3107,7 +3107,7 @@ c
       parameter(lt  =lx1*ly1*lz1*lelv)
       parameter(lxyz=lx1*ly1*lz1)
 
-      common /scruz/    sij  (lx1*ly1*lz1,6,lelv)
+      common /scruz_rans_komg/    sij  (lx1*ly1*lz1,6,lelv)
      $                , oij  (lx1*ly1*lz1,lelv,3)
 
       real              St_mag2(lx1*ly1*lz1,lelv)
